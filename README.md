@@ -1,52 +1,54 @@
 # Sanjay Kumar
 
-**Engineering leader building AI systems and scalable platforms.**
+**Engineering leader building production AI systems: agents, LLM inference and evaluation.**
 
-Former Head of Engineering at Drive lah. I have 10+ years of software engineering experience and have led a team of 12–15 engineers across marketplace platforms serving Singapore and Australia.
-
-My work combines technical strategy and hands-on architecture with hiring, performance reviews, promotions, product roadmap decisions and infrastructure budget ownership.
+Former Head of Engineering at Drive lah (Singapore and Australia). I have 10+ years in software
+engineering, and I led 12–15 engineers, owning hiring, performance, the product roadmap and the
+infrastructure budget.
 
 [Portfolio](https://sanjox.tech) · [LinkedIn](https://www.linkedin.com/in/sanjoxtech/) · [Email](mailto:sanjox.tech@gmail.com)
 
 ## What I am building
 
-A connected AI systems program: build and adapt models, serve them efficiently, run useful tasks, and use measured failures to guide the next improvement.
+Three connected systems: one adapts models, one serves them efficiently, and one runs agents on real
+tasks. Measured failures from those runs guide the next improvement.
 
 ![Connected model, inference and agent systems](assets/model-systems.svg)
 
-| Project | Engineering focus | Current scope |
+| Project | What it is | Measured result |
 | --- | --- | --- |
-| **[FactoryOS](https://github.com/sanjoxtech/factoryos)** | Durable work graphs, worker leases, independent verification, isolated execution and repeated harness evaluations | Private development; implemented runtime and evaluation workflows, with further synthesis and external qualification in progress |
-| **[InferStack](https://github.com/sanjoxtech/inferstack)** | Model serving, batching and caching, inference experiments, evidence-based acceptance and release lifecycle | Private development; native runtime and optimization candidates with scoped GPU qualification |
-| **[Model Foundry](https://github.com/sanjoxtech/model-foundry)** | Model inspection, immutable registry and lineage, benchmark controls and adaptation/post-training recipes | Private development; lifecycle and backend integration work, with model-quality results evaluated separately |
+| **[InferStack](https://github.com/sanjoxtech/inferstack)** (open source) | LLM inference engine in PyTorch and Triton: CUDA-graph decode, continuous batching, prefix caching and speculative decoding. A fair benchmark harness runs it against vLLM and SGLang. | Ahead of both in 12 of 16 benchmark cells (1.13–1.55×) on one NVIDIA L4 with Qwen3.5-2B. It still trails on prefill-heavy load, and the README says so. |
+| **FactoryOS** (private) | Agent control plane and evaluation lab: durable work graph, Docker and Kubernetes sandboxes, approvals, MCP and A2A, and sealed held-out evals | 99.8% success vs 52–66% for three open-source agent harnesses on the same model, tasks and checker. One harness change added 28 points on 270 unseen coding tasks. |
+| **Model Foundry** (private) | Model registry, lineage and post-training (SFT, GRPO, LoRA) | A 2B coding agent went from 13/60 to 41/60 on unseen tasks with GRPO, and scored 180/180 on held-out internal tasks after SFT |
 
-These source repositories are currently private. The diagram describes the architecture and development direction; it is not a claim that every end-to-end improvement loop is production-qualified.
+Every result comes from the repo's own dated reports, with the setup stated. FactoryOS and Model Foundry
+results are on internal task suites, not public benchmarks.
 
 ## Engineering leadership
 
-At Drive lah and Drive mate, my work spanned:
+At Drive lah and Drive mate, I:
 
-- Marketplace systems, payments, integrations and operational workflows across two markets.
-- A staged Trip Management System transformation using domain services, gRPC contracts, Kafka and transactional outbox patterns.
-- AWS infrastructure, Terraform, CI/CD, observability and cloud cost management.
-- AI-assisted support, sales, verification and collections, with tools, state and human escalation.
-- Engineering automation connecting tickets, coding agents and reviewable pull requests.
+- put 8 AI agents into production: support agents handle 60% of support volume, collections reached an
+  89% collection rate, and the sales agent converts 23% of leads vs 11% for the human team;
+- built an identity-verification pipeline with LLM and vision checks, where edge cases go to human
+  reviewers;
+- replaced QuickBooks with an in-house AI finance ledger;
+- directed the rebuild of the marketplace core into about 19 domain services, using gRPC, Kafka and the
+  transactional outbox pattern, with Terraform on AWS;
+- set up engineering automation in which Jira tickets become reviewable pull requests through coding
+  agents, and engineers always merge.
 
 Company source code and confidential operational details remain private.
 
 ## Public work
 
-- **[penprint](https://github.com/sanjoxtech/penprint)** — deterministic text-style checks for writing workflows.
-- **[sanjox.tech](https://sanjox.tech)** — my portfolio and project background.
-
-## Technical interests
-
-Agent reliability and evaluation · inference performance and measurement · model adaptation · distributed systems · developer tooling.
-
-I value small reproducible experiments, explicit failure handling and clear evidence about what works. My open-source contribution focus is durable agent execution, inference benchmarking and model-training tooling; contributions will be linked here as they land.
+- **[InferStack](https://github.com/sanjoxtech/inferstack)**: open-source LLM inference engine and benchmark harness.
+- **[penprint](https://github.com/sanjoxtech/penprint)**: deterministic text-style checks for writing workflows.
+- **[pipper](https://github.com/sanjoxtech/pipper)**: runs the Claude CLI headlessly from scripts and jobs.
 
 ## Work with me
 
-Based in Delhi, India. Exploring **Head of Engineering and Director of Engineering** opportunities where I can combine team leadership with hands-on AI and platform engineering.
+I'm based in Delhi, India, and open to Head or Director of Engineering, Staff AI or Platform, and Forward
+Deployed AI roles.
 
-**Python · TypeScript · Node.js · AWS · PostgreSQL · Redis · Kafka · Docker · Terraform**
+**Python · TypeScript · PyTorch · Triton · vLLM · SGLang · AWS · Terraform · Kubernetes · Kafka · PostgreSQL**
