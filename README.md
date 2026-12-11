@@ -43,8 +43,6 @@ Company source code and confidential operational details remain private.
 ## Public work
 
 - **[InferStack](https://github.com/sanjoxtech/inferstack)**: open-source LLM inference engine and benchmark harness.
-- **[penprint](https://github.com/sanjoxtech/penprint)**: deterministic text-style checks for writing workflows.
-- **[pipper](https://github.com/sanjoxtech/pipper)**: runs the Claude CLI headlessly from scripts and jobs.
 
 ## Work with me
 
